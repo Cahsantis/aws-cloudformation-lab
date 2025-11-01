@@ -1,6 +1,11 @@
-aws-cloudformation-lab/
-│
-├── README.md           <- arquivo principal com toda a documentação
-├── /images             <- pasta opcional para capturas de tela
-├── templates/          <- arquivos CloudFormation que você criar
-└── notes.md            <- anotações extras ou insights# aws-cloudformation-lab
+1. Estrutura de contas bem planejada
+→ Separe ambientes (produção, dev, segurança, logs) usando AWS Organizations e SCPs.
+💡 Garante isolamento, governança e facilita auditoria e controle de custos.
+
+2. Infraestrutura como código (IaC)
+→ Use CloudFormation ou AWS CDK desde o início.
+💡 Evita configurações manuais, facilita replicar ambientes e reduz erros.
+
+3. Segurança, custo e governança integrados
+→ Aplique boas práticas de IAM, monitoramento e tagging.
+💡 Mantém o ambiente seguro, rastreável e financeiramente sustentável.
